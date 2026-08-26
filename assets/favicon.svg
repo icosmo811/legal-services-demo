@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <path
+    fill="#0c2238"
+    d="M32 2 58 13v35L32 62 6 48V13L32 2Z"
+  />
+  <path
+    fill="none"
+    stroke="#b08a55"
+    stroke-width="2"
+    d="M32 7 53 16v29L32 56 11 45V16L32 7Z"
+  />
+  <text
+    x="32"
+    y="38"
+    fill="#fbfaf7"
+    font-family="Georgia, serif"
+    font-size="20"
+    text-anchor="middle"
+  >LS</text>
+</svg>
